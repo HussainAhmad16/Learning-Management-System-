@@ -1,0 +1,37 @@
+.boxes .box-icon {
+
+        transition-timing-function: ease-in !important;
+        transition: 0.2s !important;
+
+    } 
+     .boxes:hover .box-icon {
+        transform: scale(1.1);
+    } 
+
+   
+ .boxes a{
+
+    color: #4477CE !important
+}
+ /* .boxes a:hover {
+
+    color: rgb(17, 123, 245) !important;
+  
+} */
+ /* a .box:hover {
+
+    border-top:12px solid #F8DE22 !important;
+} */
+ a .box {
+
+    border-top:6px solid #F8DE22 !important;
+}
+.box:hover {
+
+  
+    transition: 0.1s !important;
+}
+
+    /* .boxes:not(:hover) .box-icon {
+    transform: scale(1);
+} 

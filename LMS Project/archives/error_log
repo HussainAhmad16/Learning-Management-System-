@@ -1,0 +1,511 @@
+[12-Aug-2025 12:51:06 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[12-Aug-2025 12:51:06 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[12-Aug-2025 16:48:20 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[12-Aug-2025 16:48:20 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 08:53:05 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 08:53:05 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 08:53:47 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 08:53:47 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 09:39:17 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 09:39:17 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 09:39:17 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 09:39:22 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:34:45 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:35:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:35:20 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:35:49 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:36:05 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:36:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:36:35 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:36:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:37:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:17 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:37:17 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:37:17 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:37:18 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:37:32 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:47 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:37:47 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:37:48 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[13-Aug-2025 11:40:24 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[13-Aug-2025 11:59:56 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 11:59:56 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 12:16:42 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 12:16:42 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 12:25:13 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 12:25:13 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 13:29:55 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[13-Aug-2025 13:29:55 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 08:29:52 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 08:29:52 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 09:57:54 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 09:57:54 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:08:01 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:08:01 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:34:51 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:34:51 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:35:06 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:35:06 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:59:06 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 10:59:06 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 11:07:25 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 11:07:25 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[14-Aug-2025 12:27:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[14-Aug-2025 12:27:44 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[14-Aug-2025 12:29:29 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 12:29:29 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 12:30:19 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 12:30:19 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:15:55 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:15:55 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:15:57 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:15:57 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:16:50 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:16:50 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:17:05 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:17:05 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:31:48 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 13:31:48 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 16:02:51 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 16:02:51 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 16:39:46 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[14-Aug-2025 16:39:46 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 10:07:01 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 10:07:01 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[15-Aug-2025 12:18:04 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 15:20:52 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 15:20:52 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 15:24:43 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 15:24:43 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[15-Aug-2025 15:25:25 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[15-Aug-2025 15:25:35 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 15:25:35 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 15:25:45 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 15:25:45 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 16:31:43 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[15-Aug-2025 16:31:43 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 09:37:23 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 09:37:23 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[16-Aug-2025 09:50:38 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 10:04:33 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 10:04:33 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 10:14:30 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 10:14:30 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 12:41:28 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[16-Aug-2025 12:41:28 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[16-Aug-2025 12:41:28 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[16-Aug-2025 12:41:30 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[16-Aug-2025 12:42:07 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 12:42:07 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 12:42:23 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 12:42:23 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 14:48:41 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 14:48:41 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 15:52:35 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 15:52:35 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 15:56:07 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 15:56:07 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 16:06:51 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 16:06:51 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 19:21:00 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[16-Aug-2025 19:21:00 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[17-Aug-2025 12:36:27 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[17-Aug-2025 12:36:27 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[17-Aug-2025 13:09:01 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[17-Aug-2025 13:09:01 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 09:52:45 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 09:52:45 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 09:52:51 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 09:52:51 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 10:08:01 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[18-Aug-2025 10:08:01 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[18-Aug-2025 10:08:01 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[18-Aug-2025 10:08:03 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[18-Aug-2025 10:50:43 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[18-Aug-2025 10:51:42 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 10:56:37 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 10:56:37 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 11:02:23 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 11:02:23 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 11:25:25 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 11:25:25 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 11:26:55 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 11:26:55 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 12:13:59 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 12:13:59 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 39
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 63
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 87
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 187
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  Undefined array key "permissions" in /home/hussain/public_html/includes/admin_panel_sidebar.php on line 284
+[18-Aug-2025 12:19:06 Asia/Dubai] PHP Warning:  foreach() argument must be of type array|object, null given in /home/hussain/public_html/includes/functions/permissions.php on line 8
+[18-Aug-2025 12:49:43 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 12:49:43 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 17:06:00 Asia/Dubai] PHP Warning:  include(includes/footer.php): Failed to open stream: No such file or directory in /home/hussain/public_html/archives/archive_panel.php on line 107
+[18-Aug-2025 17:06:00 Asia/Dubai] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/hussain/public_html/archives/archive_panel.php on line 107

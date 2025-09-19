@@ -1,0 +1,304 @@
+body {
+  overflow-x: hidden;
+}
+
+.flexMain {
+  display: flex;
+  align-items: center;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.flex2 {
+  flex: 2;
+}
+
+.flex3 {
+  flex: 3;
+}
+
+button.siteLink {
+  border: none;
+  display: inline-block;
+  min-width: 115px;
+}
+
+.whiteLink {
+  background: #fff;
+  color: #4477CE;
+}
+
+.whiteLink:active {
+  background: #4477CE;
+  color: #fff;
+}
+
+.blackLink {
+  color: #fff;
+  background: #232323;
+  transition: all 300ms linear;
+}
+
+.blackLink:active {
+  color: #000;
+  background: #fff;
+}
+
+#siteBrand {
+  font-family: impact;
+  letter-spacing: -1px;
+  font-size: 32px;
+  color: #4477CE;
+  line-height: 1em;
+}
+
+#menuDrawer {
+  background: #fff;
+  position: fixed;
+  height: 100vh;
+  overflow: auto;
+  top: 0;
+  left: 0;
+  border-right: 1px solid #eaeaea;
+  min-width: 17%;
+  max-width: 220px;
+  width: 100%;
+  transform: translateX(-100%);
+  transition: transform 200ms linear;
+}
+
+#mainNavigation {
+  transition: transform 200ms linear;
+  background: #fff;
+  box-shadow: none !important;
+}
+
+#menuHolder {
+  position: fixed !important;
+  top: 0 !important;
+  background: #fff;
+  z-index: 1000 !important;
+  transition: transform 200ms linear !important;
+  width: 100%;
+}
+
+.drawMenu > #menuDrawer {
+  transform: translateX(0%);
+}
+
+.drawMenu > #mainNavigation {
+  transform: translateX(17%);
+}
+
+.fa-times {
+  cursor: pointer;
+}
+
+a.nav-menu-item:hover {
+  margin-left: 2px;
+  border-left: 10px solid #F8DE22;
+  cursor: pointer;
+}
+
+a.nav-menu-item {
+  transition: border 100ms linear;
+  text-decoration: none;
+  display: block;
+  padding: 18px;
+  padding-left: 32px;
+  border-bottom: 1px solid #eaeaea;
+  font-weight: bold;
+  color: #4477CE;
+}
+
+select.noStyle {
+  border: none;
+  outline: none;
+}
+
+.login-btn {
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  border-radius: 10px;
+  background: #4477CE;
+  color: white;
+}
+
+.login-btn:hover {
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+  transform: scale(1.05);
+  background-color: white;
+  color: black !important;
+}
+
+.menu-button {
+  transition-timing-function: ease-in;
+  transition: 0.1s !important;
+  color: #232323;
+  border-bottom: 5px solid white !important;
+  display: none !important;
+}
+
+.menu-button:hover {
+  margin-left: 2px;
+  border-bottom: 5px solid #F8DE22 !important;
+  cursor: pointer;
+  background-color: white;
+  color: #4477CE;
+}
+
+.styled-link {
+  text-decoration: none;
+  color: #3498db;
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 5px solid white !important;
+}
+
+.styled-link:hover {
+  border-bottom: 5px solid #F8DE22 !important;
+}
+
+.styled-link i {
+  font-size: 1.2em;
+  margin-right: 5px;
+}
+
+.logo {
+  width: 11%;
+  border-right: 2px solid black !important;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+.navbar {
+  box-shadow: 10px -2px 12px !important;
+}
+
+.breadcrumb {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.breadcrumb li {
+  display: inline;
+}
+
+.breadcrumb li:not(:last-child)::after {
+  content: " > ";
+}
+
+.breadcrumb a {
+  text-decoration: none;
+}
+
+.dropdown-menu {
+  border: none !important;
+  color: #4477CE !important;
+}
+
+.dropdown-menu a {
+  text-align: center;
+  font-weight: bold;
+  color: #4477CE !important;
+  padding: 18px;
+}
+
+.navbar-open {
+  transition: margin 200ms linear;
+}
+
+#searchCollapse {
+  position: absolute;
+  top: 81px;
+  left: 0;
+  right: 0;
+  background-color: white;
+  z-index: 999;
+  background-color: transparent;
+}
+
+.navbar {
+  transition: transform 0.3s ease-in-out;
+}
+
+.navbar.hidden {
+  transform: translateY(-100%);
+}
+.mobile-banner {
+  display: none;
+  text-align: start;
+  padding: 10px;
+  background-color: #fff; /* Or any color you prefer */
+}
+.logo-banner {
+  width: 20%; /* Reduced width for a more compact logo */
+  border-right: 1px solid black !important;
+  padding: 5px 10px; /* Reduced padding to decrease height */
+}
+
+.mobile-banner {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px; /* Decreased padding to reduce overall height */
+}
+
+.mobile-banner .dropdown {
+  margin: 0; /* Removes extra margin */
+}
+
+.mobile-banner .btn {
+  padding: 5px 10px; /* Smaller padding for the dropdown button */
+}
+
+.mobile-banner .dropdown-toggle {
+  font-size: 0.9rem; /* Smaller font size for the text */
+}
+
+.mobile-banner .dropdown-menu {
+  font-size: 0.9rem; /* Smaller font size for the dropdown items */
+  padding: 5px; /* Decreased padding */
+}
+
+.mobile-banner img.rounded-circle {
+  width: 40px; /* Smaller profile image */
+  height: 40px; /* Make the height equal to width for a perfect circle */
+}
+
+/* Media Query for Mobile Screens */
+@media screen and (max-width: 768px) {
+  #menuDrawer {
+    max-width: none;
+    width: 100%;
+  }
+
+  #menuHolder {
+    position: fixed !important;
+    bottom: 0 !important;
+    top: auto !important; /* Make sure top is auto to avoid conflicts */
+    background: #fff;
+    z-index: 1000 !important;
+    transition: transform 200ms linear !important;
+    width: 100%;
+    margin-top:40px;
+  }
+
+  .menu-button {
+    display: block !important;
+  }
+
+  .logo {
+    display: none !important;
+  }
+  .mobile-banner {
+  display: flex;
+
+}
+
+
+ 
+}

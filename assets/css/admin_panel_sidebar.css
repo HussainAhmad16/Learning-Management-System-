@@ -1,0 +1,93 @@
+.accordion-button:not(.collapsed)::after {
+    background-image: var(--bs-accordion-btn-active-icon);
+    transform: var(--bs-accordion-btn-icon-transform);
+}
+.sub-accordion-button{
+    border-radius: 0px !important;
+    background: none !important;
+        position: relative;
+display: flex;
+align-items: center;
+width: 100%;
+padding: var(--bs-accordion-btn-padding-y) var(--bs-accordion-btn-padding-x);
+font-size: 1rem;
+color: var(--bs-accordion-btn-color);
+text-align: left;
+background-color: var(--bs-accordion-btn-bg);
+border: 0;
+border-radius: 0;
+overflow-anchor: none;
+transition:none;
+}
+.sub-accordion-button:active,
+.sub-accordion-button:focus {
+outline: none !important; /* Remove the outline on focus (optional) */
+border: none !important;
+}
+
+/* .accordion-body {
+    background: #4477CE;
+    border-radius: 0px 0px 5px 5px;
+        } */
+        .accordion-body:hover {
+            color: #4477CE; /* Change text color on hover to a contrasting color */
+            
+        }
+        
+         .accordion-button {
+            background: #4477CE !important;}
+            
+            .active-link {
+            color: #4477CE;
+            /* text-underline-offset: 4px; 
+            text-decoration: underline; */
+        }
+         .sub-accordion-button:hover {
+             color: #4477CE !important;
+             transition:none;
+         }
+            
+        
+        
+        .nav-item:hover {
+                background: rgba(255, 255, 255, 0.2) !important;
+            }
+            @media (max-width: 1000px) {
+                .accordion {
+                    margin-bottom:30px;
+                }
+        
+                #content {
+                    display: block;
+                }
+        
+                #wrapper {
+                    margin-top: 120px;
+                }
+                .card {
+                    height: 100%;
+                    margin-bottom:20px;
+                    
+                }
+                #mob_back{
+                    display:block !important;
+                }
+              
+                
+            }
+            .accordion-a{
+                color:black ;
+            }
+       
+.arrow-icon::before {
+    content: "\f078"; 
+    font-family: "Font Awesome 5 Free"; 
+    transition: transform 0.2s ease-in-out !important; 
+    transform: rotate(180deg); 
+}
+
+.rotate {
+    transform: rotate(360deg); 
+   
+    transition: transform 0.2s ease-in-out !important; 
+}

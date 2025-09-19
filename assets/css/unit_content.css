@@ -1,0 +1,55 @@
+.unit-a:hover {
+    color: #4477CE !important;
+    /* Change the color on hover */
+    cursor: pointer !important;
+    /* Change cursor to pointer on hover */
+    text-decoration: underline !important;
+    /* Underline text on hover */
+}
+
+.lesson-name {
+    flex: 1 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+.progress-icon {
+    width: 100px !important;
+    /* Adjust the width as needed */
+    display: flex !important;
+    align-items: center !important;
+}
+
+.lesson-done {
+    color: green !important;
+}
+
+
+/* Add styles for responsive table */
+.responsive-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.responsive-table th,
+.responsive-table td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+
+@media (max-width: 600px) {
+    .responsive-table {
+        font-size: 14px;
+    }
+
+
+}
+
+  
+  
+  

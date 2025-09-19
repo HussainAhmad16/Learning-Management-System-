@@ -1,0 +1,27 @@
+{
+    "name": "anger/ddclms",
+    "require": {
+        "phpoffice/phpspreadsheet": "^1.29",
+        "php-curl-class/php-curl-class": "^9.18",
+        "setasign/fpdf": "^1.8",
+        "setasign/fpdi": "^2.5",
+        "tecnickcom/tcpdf": "^6.10"
+        
+    },
+    "autoload": {
+        "psr-4": {
+            "Anger\\Ddclms\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Muhammad Ahmad",
+            "email": "coderfounded@gmail.com"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}

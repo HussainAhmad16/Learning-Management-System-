@@ -1,0 +1,77 @@
+RewriteOptions inherit
+# Header always set Access-Control-Allow-Headers "Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token"
+# Header always set Access-Control-Allow-Methods "OPTIONS,POST"
+# Header always set Access-Control-Allow-Origin "*"
+
+Options +FollowSymLinks
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+
+# ✅ WebSocket reverse proxy (added safely before root rules)
+# Proxy WebSocket requests to local WebSocket server on port 8080
+<IfModule mod_rewrite.c>
+  RewriteCond %{HTTP:Upgrade} =websocket [NC]
+  RewriteRule ^ws/?$ ws://127.0.0.1:8080/ [P,L]
+</IfModule>
+
+# Redirect the root URL (domain name) to /auth/login
+RewriteRule ^$ /auth/login [R=301,L]
+
+# clean URLs for courses
+RewriteRule ^courses/units/(\d+)/([^/]+)$ courses/units.php?course_id=$1&language=$2 [L]
+RewriteRule ^courses/edit/(\d+)/([^/]+)$ courses/edit_course.php?course_id=$1&language=$2 [L]
+RewriteRule ^courses/add_unit/(\d+)$ courses/add_unit.php?course_id=$1 [L]
+RewriteRule ^courses/add_lesson/(\d+)/(\d+)/([^/]+)$ courses/add_lesson.php?course_id=$1&unit_id=$2&language=$3 [L]
+RewriteRule ^courses/back/(\d+)$ courses/units.php?course_id=$1 [L]
+RewriteRule ^courses/units/(\d+)/([^/]+)$ courses/units.php?course_id=$1&language=$2 [L]
+RewriteRule ^courses/unit_content/(\d+)/(\d+)/([^/]+)/([^/]+)$ courses/unit_content.php?unit_id=$1&course_id=$2&language=$4 [L]
+RewriteRule ^courses/units/(\d+)$ courses/units.php?course_id=$1 [L]
+
+# clean URLs for lessons
+RewriteRule ^lessons/([0-9]+)/([0-9]+)/([^/]+)/([a-z]+)$ courses/lesson_content.php?lesson_id=$1&unit_id=$2&unit_name=$3&language=$4 [NC,L]
+RewriteRule ^courses/lesson_content/(\d+)/(\d+)/([^/]+)/([^/]+)/(\d+)$ courses/lesson_content.php?lesson_id=$1&unit_id=$2&unit_name=$3&language=$4&course_id=$5 [NC,L]
+RewriteRule ^courses/lesson_content/([0-9]+)/([a-zA-Z0-9-]+)/?$ courses/lesson_content.php?lesson_id=$1&unit_id=$2&unit_name=$3&language=$4&course_id=$5 [NC,L]
+RewriteRule ^courses/lesson_content/([0-9]+)/([a-zA-Z0-9-]+)/?$ courses/lesson_content.php?lesson_id=$1&unit_id=$2&unit_name=$3&language=$4&course_id=$5 [NC,L]
+RewriteRule ^courses/edit_lesson/(\d+)/(\d+)/([^/]+)/([^/]+)/(\d+)$ courses/edit_lesson.php?lesson_id=$1&unit_id=$2&unit_name=$3&language=$4&course_id=$5 [NC,L]
+
+# Remove .php extension from all files
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php8_module>
+  php_flag display_errors Off
+  php_value max_execution_time 1800
+  php_value max_input_time 1800
+  php_value max_input_vars 1000
+  php_value memory_limit 128M
+  php_value post_max_size 1050M
+  php_value session.gc_maxlifetime 0
+  php_value session.save_path "/var/cpanel/php/sessions/ea-php81"
+  php_value upload_max_filesize 1024M
+  php_flag zlib.output_compression Off
+</IfModule>
+<IfModule lsapi_module>
+  php_flag display_errors Off
+  php_value max_execution_time 1800
+  php_value max_input_time 1800
+  php_value max_input_vars 1000
+  php_value memory_limit 128M
+  php_value post_max_size 1050M
+  php_value session.gc_maxlifetime 0
+  php_value session.save_path "/var/cpanel/php/sessions/ea-php81"
+  php_value upload_max_filesize 1024M
+  php_flag zlib.output_compression Off
+</IfModule>
+# END cPanel-generated php ini directives, do not edit
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php81” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

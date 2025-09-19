@@ -1,0 +1,40 @@
+ /* Custom styling for input placeholders */
+ .form-control::placeholder {
+    color: #999;
+    opacity: 1;
+    transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.form-control:focus::placeholder {
+    opacity: 0.6;
+    color: #666;
+}
+
+/* Custom styling for input fields on hover */
+.form-control:hover {
+
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+    /* Blue shadow on hover */
+}
+
+/* Custom styling for input fields when focused */
+.form-control:focus {
+    border-color: rgba(0, 123, 255, 0.5) !important;
+    /* Blue border on focus */
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+    /* Blue shadow on focus */
+}
+
+/* Custom styling for text smoother */
+.text-smooth {
+    transition: color 0.3s ease !important;
+    color: #666 !important;
+}
+
+.text-smooth:hover {
+    color: #000 !important;
+}
+
+.login-btn:hover {
+    background: linear-gradient(to right, #f6b444, #e2c268) !important;
+}

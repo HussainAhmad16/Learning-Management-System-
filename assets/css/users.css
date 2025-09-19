@@ -1,0 +1,28 @@
+.th {
+
+    background-color: #4477CE !important;
+    color: white !important;
+  }
+  .card-shadow{
+    box-shadow: 12px 12px 0px rgba(0, 0, 0, 0.1);
+    border-radius: 0px;
+    padding: 20px;
+  }
+  .status-button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 0;
+  }
+  .status-button i {
+    font-size: 24px;
+  }
+  .status-on {
+    color: #00CC00;
+  }
+  .status-off {
+    color: #A9A9A9;
+  }
+  .input-group-text {
+    border-radius: 0px;
+  }

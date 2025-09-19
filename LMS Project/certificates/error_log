@@ -1,0 +1,111 @@
+[12-Aug-2025 17:00:58 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[12-Aug-2025 17:00:58 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[12-Aug-2025 17:00:58 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[12-Aug-2025 17:00:58 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[12-Aug-2025 17:00:58 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[12-Aug-2025 17:00:58 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[12-Aug-2025 17:00:58 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[12-Aug-2025 17:06:45 Asia/Dubai] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/hussain/public_html/certificates/certificate_page.php:40
+Stack trace:
+#0 /home/hussain/public_html/certificates/certificate_page.php(40): mysqli->prepare('SELECT c.course...')
+#1 {main}
+  thrown in /home/hussain/public_html/certificates/certificate_page.php on line 40
+[12-Aug-2025 19:56:28 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[12-Aug-2025 19:56:28 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[12-Aug-2025 19:56:28 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[12-Aug-2025 19:56:28 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[12-Aug-2025 19:56:28 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[12-Aug-2025 19:56:28 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[12-Aug-2025 19:56:28 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[13-Aug-2025 16:43:55 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 19:17:16 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[13-Aug-2025 19:17:16 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[13-Aug-2025 19:17:16 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[13-Aug-2025 19:17:16 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[13-Aug-2025 19:17:16 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[13-Aug-2025 19:17:16 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[13-Aug-2025 19:17:16 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[14-Aug-2025 16:13:44 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[14-Aug-2025 16:13:44 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[14-Aug-2025 16:13:44 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[14-Aug-2025 16:13:44 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[14-Aug-2025 16:13:44 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[14-Aug-2025 16:13:44 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[14-Aug-2025 16:13:44 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[14-Aug-2025 16:39:55 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[14-Aug-2025 16:39:55 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[14-Aug-2025 16:39:55 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[14-Aug-2025 16:39:55 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[14-Aug-2025 16:39:55 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[14-Aug-2025 16:39:55 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[14-Aug-2025 16:39:55 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[15-Aug-2025 10:09:56 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[15-Aug-2025 10:09:56 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[15-Aug-2025 10:09:56 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[15-Aug-2025 10:09:56 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[15-Aug-2025 10:09:56 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[15-Aug-2025 10:09:56 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[15-Aug-2025 10:09:56 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[15-Aug-2025 21:48:18 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[15-Aug-2025 21:48:18 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[15-Aug-2025 21:48:18 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[15-Aug-2025 21:48:18 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[15-Aug-2025 21:48:18 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[15-Aug-2025 21:48:18 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[15-Aug-2025 21:48:18 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[16-Aug-2025 20:09:45 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[16-Aug-2025 20:09:45 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[16-Aug-2025 20:09:45 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[16-Aug-2025 20:09:45 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[16-Aug-2025 20:09:45 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[16-Aug-2025 20:09:45 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[16-Aug-2025 20:09:45 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[16-Aug-2025 21:10:37 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[16-Aug-2025 21:10:37 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[16-Aug-2025 21:10:37 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[16-Aug-2025 21:10:37 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[16-Aug-2025 21:10:37 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[16-Aug-2025 21:10:37 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[16-Aug-2025 21:10:37 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[16-Aug-2025 21:10:40 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[16-Aug-2025 21:10:40 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[16-Aug-2025 21:10:40 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[16-Aug-2025 21:10:40 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[16-Aug-2025 21:10:40 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[16-Aug-2025 21:10:40 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[16-Aug-2025 21:10:40 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[17-Aug-2025 02:21:53 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[17-Aug-2025 02:21:53 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[17-Aug-2025 02:21:53 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[17-Aug-2025 02:21:53 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[17-Aug-2025 02:21:53 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[17-Aug-2025 02:21:53 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[17-Aug-2025 02:21:53 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[17-Aug-2025 02:23:20 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[17-Aug-2025 02:23:20 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[17-Aug-2025 02:23:20 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[17-Aug-2025 02:23:20 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[17-Aug-2025 02:23:20 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[17-Aug-2025 02:23:20 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[17-Aug-2025 02:23:20 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[17-Aug-2025 15:34:02 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[17-Aug-2025 15:34:02 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[17-Aug-2025 15:34:02 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[17-Aug-2025 15:34:02 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[17-Aug-2025 15:34:02 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[17-Aug-2025 15:34:02 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[17-Aug-2025 15:34:02 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[18-Aug-2025 18:48:37 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[18-Aug-2025 18:48:37 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[18-Aug-2025 18:48:37 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[18-Aug-2025 18:48:37 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[18-Aug-2025 18:48:37 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[18-Aug-2025 18:48:37 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[18-Aug-2025 18:48:37 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32
+[18-Aug-2025 20:28:40 Asia/Dubai] PHP Warning:  Undefined array key "user_session_id" in /home/hussain/public_html/includes/head.php on line 216
+[18-Aug-2025 20:28:40 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/head.php on line 331
+[18-Aug-2025 20:28:40 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/head.php on line 457
+[18-Aug-2025 20:28:40 Asia/Dubai] PHP Warning:  Undefined array key "name" in /home/hussain/public_html/includes/navbar.php on line 165
+[18-Aug-2025 20:28:40 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/includes/navbar.php on line 169
+[18-Aug-2025 20:28:40 Asia/Dubai] PHP Warning:  Undefined variable $role in /home/hussain/public_html/includes/navbar.php on line 224
+[18-Aug-2025 20:28:40 Asia/Dubai] PHP Warning:  Undefined array key "user_tab_id" in /home/hussain/public_html/certificates/certificate_page.php on line 32

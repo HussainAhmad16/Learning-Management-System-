@@ -1,0 +1,7 @@
+<?php
+include_once("../includes/head.php");
+include_once("../includes/authentication.php");
+include_once("language.php");
+?>
+<!-- always include this inside the body  -->
+<?php include_once("../includes/navbar.php"); ?>

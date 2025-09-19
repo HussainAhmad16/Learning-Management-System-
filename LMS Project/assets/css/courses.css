@@ -1,0 +1,99 @@
+.description {
+    max-height: 70px;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+}
+
+.description.expanded {
+    max-height: none;
+}
+
+.show-more-button {
+    cursor: pointer;
+    color: blue;
+    /* You can style this button as you like */
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-courses:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn-add-course {
+    display: inline-block;
+    background-color: white;
+    color: #4477CE;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.btn-add-course:hover {
+    background-color: #4477CE;
+    color: white;
+}
+
+.btn-assign-course {
+    display: inline-block;
+    background-color: #4477CE;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.btn-assign-course:hover {
+    background-color: white;
+    color: #4477CE;
+}
+
+
+
+
+/* Style for the select container */
+.select-container {
+    position: relative;
+    display: inline-block;
+}
+
+/* Style for the custom select box */
+.custom-select {
+    width: 200px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.custom-select option {
+    text-align: center;
+}
+
+/* Style for the dropdown arrow icon */
+.custom-select + i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #333; /* Adjust the color as needed */
+    pointer-events: none;
+}

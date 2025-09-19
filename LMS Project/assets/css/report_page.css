@@ -1,0 +1,38 @@
+.text-smooth {
+    transition: color 0.3s ease !important;
+    color: #666 !important;
+}
+.text-smooth:hover {
+    color: #000 !important;
+}
+.form-control::placeholder {
+    color: #999;
+    opacity: 1;
+    transition: opacity 0.3s ease, color 0.3s ease;
+}
+.form-control:focus::placeholder {
+    opacity: 0.6;
+    color: #666;
+}
+.form-control:hover {
+
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+.form-control:focus {
+    border-color: rgba(0, 123, 255, 0.5) !important;
+ 
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.3); 
+}
+table {
+ 
+  font-family: sans-serif !important;
+  
+}
+th, td {
+  padding: 8px;
+}
+th {
+  background-color: #333 !important;
+  color: white !important;
+}

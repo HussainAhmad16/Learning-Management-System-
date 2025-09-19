@@ -1,0 +1,117 @@
+/* Base styles for iframe */
+.responsive-iframe {
+  width: 100%;
+  height: 70vh; /* Adjust height as needed */
+  overflow: hidden; /* Changed from clip to hidden */
+}
+
+/* Styles for iframe container */
+.card-iframe {
+  border: 2px solid;
+  box-shadow: 1px 1px 10px;
+}
+
+/* Styles for card header */
+.card-head {
+  border-radius: 2px 2px 0px 0px;
+  padding: 10px; /* Add padding for better spacing */
+}
+
+/* Styles for buttons in card header */
+.card-head .btn {
+  padding: 10px 15px; /* Comfortable padding */
+  border-radius: 5px; /* Rounded corners for buttons */
+  font-size: 14px; /* Consistent font size */
+  display: inline-flex;
+  align-items: center;
+}
+
+.card-head .btn i {
+  font-size: 16px; /* Slightly larger icons */
+  margin: 0; /* Reset margins */
+}
+
+.card-head .btn-primary {
+  background-color: #007bff; /* Primary color for buttons */
+  border-color: #007bff;
+}
+
+.card-head .btn-primary:hover {
+  background-color: #0056b3; /* Darker shade on hover */
+  border-color: #0056b3;
+}
+
+/* Styles for lesson completion status */
+.lesson-done {
+  color: green;
+}
+
+/* Styles for lesson names */
+.lesson-names {
+  font-size: 10px !important; /* Ensure font size is applied */
+}
+
+/* Styles for iframe container adjustments */
+.iframe-main-parent {
+  margin-top: 65px !important;
+}
+
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+  .responsive-iframe {
+    height: 50vh; /* Adjust height to be auto on mobile */
+    aspect-ratio: 16 / 19; /* Set a fixed aspect ratio for widescreen */
+    width: 100vw; /* Use full viewport width */
+    position: relative; /* For positioning */
+    left: 50%; /* Center the iframe */
+    right: 50%;
+    transform: translate(-50%, 0); /* Align center */
+  }
+
+  .card-iframe {
+    border: none;
+    box-shadow: none;
+    margin: 0 auto; /* Center the iframe container horizontally */
+  }
+
+  .iframe-main-parent {
+    margin-top: 0px !important;
+    margin-bottom: 30px !important;
+  }
+
+  .card-head {
+    background-color: #f8f9fa; /* Light background for better visibility */
+    border-top: 1px solid #dee2e6; /* Add a subtle border on top */
+    padding: 10px; /* Add padding for better spacing */
+  }
+
+  .card-head span {
+    display: none; /* Hide text in buttons */
+  }
+
+  .card-head .btn {
+    padding: 10px; /* Adjust padding for smaller buttons */
+    font-size: 16px; /* Increase icon size slightly */
+  }
+
+  .card-head .btn i {
+    margin: 0; /* Remove margin to center icons */
+  }
+
+  .lesson-names {
+    font-size: 10px !important;
+  }
+
+  .unit-list-content {
+    border-radius: 0px !important;
+    margin: 0px !important;
+  }
+  #unitContentList{
+      margin-bottom:50px !important;
+  }
+}
+
+.hover-effect:hover {
+  background-color: #f0f0f0 !important; /* Light grey background on hover */
+  cursor: pointer;
+}

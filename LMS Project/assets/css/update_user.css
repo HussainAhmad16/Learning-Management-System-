@@ -1,0 +1,150 @@
+.main-body {
+    padding: 15px;
+}
+
+.card {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, .1), 0 1px 2px 0 rgba(0, 0, 0, .06);
+}
+
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 0 solid rgba(0, 0, 0, .125);
+    border-radius: .25rem;
+}
+
+.card-body {
+    flex: 1 1 auto;
+    min-height: 1px;
+    padding: 1rem;
+}
+
+.gutters-sm {
+    margin-right: -8px;
+    margin-left: -8px;
+}
+
+.gutters-sm>.col,
+.gutters-sm>[class*=col-] {
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
+.mb-3,
+.my-3 {
+    margin-bottom: 1rem !important;
+}
+
+.bg-gray-300 {
+    background-color: #e2e8f0;
+}
+
+.h-100 {
+    height: 100% !important;
+}
+
+.shadow-none {
+    box-shadow: none !important;
+}
+.web-color{
+    transition-timing-function: ease-in;
+transition: 0.2s;
+}
+.web-color:hover{
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    transform: scale(1.1);
+background-color: #4477CE;
+}
+
+.text-green{
+    
+  cursor:pointer;
+    color: #4477CE;
+    background: none !important;
+    border: none;
+    
+}
+
+.text-green:hover{
+    background-color: none !important;
+    transition: background-color 0.2s, transform 0.2s;
+
+}
+.text-grey {
+cursor: pointer;
+border: none;
+transition: background-color 0.2s, transform 0.2s;
+background: none !important;
+}
+
+.text-grey:hover {
+
+transform: scale(1.05);
+color: #4477CE;
+}
+
+.form-control{
+border: none !important;
+}
+.form-control:hover {
+
+box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+/* Blue shadow on hover */
+}
+
+/* Custom styling for input fields when focused */
+.form-control:focus {
+border-color: rgba(0, 123, 255, 0.5) !important;
+/* Blue border on focus */
+box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+/* Blue shadow on focus */
+}
+
+/* Custom styling for text smoother */
+.text-smooth {
+transition: color 0.3s ease !important;
+color: #666 !important;
+}
+
+.text-smooth:hover {
+color: #000 !important;
+}
+.muted {
+background-color: #f2f2f2; /* Light gray background */
+color: #999; /* Light gray text color */
+border: 1px solid #ccc; /* Light gray border */
+cursor: not-allowed; /* Change cursor to indicate it's not editable */
+}
+#updateButton{
+    background-color:#4477CE !important;
+    display: none;
+}
+
+/* Styling for the status switch button */
+.status-button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    
+  }
+
+  .status-button i {
+    font-size: 24px;
+  }
+
+  /* Styling for the "on" status */
+  .status-on {
+    color: #00CC00;
+    /* Green color for "on" status */
+  }
+
+  /* Styling for the "off" status */
+  .status-off {
+    color: #A9A9A9;
+    /* Grey color for "off" status */
+  }
